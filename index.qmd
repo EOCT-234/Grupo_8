@@ -1,0 +1,74 @@
+---
+title: "Grupo_8"
+format:
+  html:
+    mainfont: Tinos
+    title-block-banner: false
+    toc: false
+    number-sections: false
+---
+
+## Escuela profesional:
+
+Ingeniería agrónoma
+
+## Curso:
+
+Cultivos Tropicales
+
+## Ciclo:
+
+IX
+
+## Docente:
+
+Vasquez Garcia, Jheiner
+
+## Integrantes:
+
+Chuquizuta Guelac, Royber
+
+Vasquez Guevara, Jheferson
+
+Tuesta Chichipe, Aracely
+
+Ruiz Frías, Kelly Saray
+
+Neyra Alarcon, Shirley
+
+## Variedad:
+
+1.  CC 91- 1555
+2.  Caña de Azúcar Roja
+
+## Datos de colecta:
+
+1.  CC 91- 1555:
+
+Localidad: La Colpa
+
+Distrito: Chachapoyas
+
+Provincia: Chachapoyas
+
+Región: Amazonas
+
+2.  Caña de Azúcar Roja:
+
+Anexo: Nuevo Luya
+
+Distrito: Cohechan
+
+Provincia: Luya
+
+Región: Amazonas
+
+## Descripción de la variedad:
+
+1.  CC 91-1555:
+
+Es una variedad de caña de azúcar desarrollada por Cenicaña (Centro de Investigación de la Caña de Azúcar de Colombia). Se caracteriza por su alto rendimiento en sacarosa, buena adaptación a climas cálidos y medios, tallos de diámetro mediano con entrenudos cilíndricos de coloración verde-amarillenta con exposición al sol. Presenta buena resistencia al volcamiento, tolerancia a enfermedades como el carbón y la roya, y una maduración de ciclo intermedio. Es muy utilizada en zonas productoras de panela y azúcar en Colombia y países andinos.
+
+2.  Caña de Azúcar Roja:
+
+Es una variedad tradicional y ornamental de caña de azúcar reconocida por el color rojizo-púrpura intenso de sus tallos y hojas, producto de la presencia de antocianinas. Alcanza entre 2 y 4 metros de altura, con tallos gruesos y jugosos de alto contenido de azúcar. Es una de las especies más antiguas cultivadas del género *Saccharum,* originaria del sudeste asiático. Se adapta bien a climas tropicales y subtropicales, se usa tanto para producción de jugo de caña, rapadura y panela, como planta ornamental y medicinal en algunas culturas.
